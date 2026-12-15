@@ -1,2 +1,4 @@
 google.com, pub-7871017136061682, DIRECT, f08c47fec0942fa0
 vungle.com, 6b1e252d534cefa69b8e843d, DIRECT, c107d686becd2d77
+unity.com, 1375291874802, DIRECT, 96cabb5fbdde37a7
+facebook.com, 204056176879570, RESELLER, c3e20eee3f780d68
